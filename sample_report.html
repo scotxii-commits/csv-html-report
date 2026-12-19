@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sample Sales Report</title><style>
+body { font-family: system-ui, Arial, sans-serif; margin: 2rem; color: #1a1a1a; }
+h1 { font-size: 1.4rem; }
+table { border-collapse: collapse; margin: 1rem 0 2rem; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.7rem; text-align: left; }
+th { background: #f0f0f0; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.meta { color: #555; }
+</style></head><body>
+<h1>Sample Sales Report</h1>
+<p class="meta">5 rows &middot; 4 columns</p>
+<h2>Numeric summary</h2><table>
+<tr><th>Column</th><th>Count</th><th>Sum</th><th>Average</th><th>Min</th><th>Max</th></tr>
+<tr><td>qty</td><td class="num">5</td><td class="num">94</td><td class="num">18.80</td><td class="num">9</td><td class="num">31</td></tr>
+<tr><td>unit_price</td><td class="num">5</td><td class="num">45</td><td class="num">9</td><td class="num">4.75</td><td class="num">12.50</td></tr>
+</table>
+<h2>Data</h2><table>
+<tr><th>product</th><th>category</th><th>qty</th><th>unit_price</th></tr>
+<tr><td>Coffee beans 1kg</td><td>Drinks</td><td class="num">24</td><td class="num">12.50</td></tr>
+<tr><td>Green tea 250g</td><td>Drinks</td><td class="num">18</td><td class="num">7.25</td></tr>
+<tr><td>Olive oil 1L</td><td>Grocery</td><td class="num">9</td><td class="num">11.00</td></tr>
+<tr><td>Dates 500g</td><td>Grocery</td><td class="num">31</td><td class="num">4.75</td></tr>
+<tr><td>Honey jar 350g</td><td>Grocery</td><td class="num">12</td><td class="num">9.50</td></tr>
+</table></body></html>
